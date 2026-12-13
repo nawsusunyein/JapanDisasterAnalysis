@@ -718,6 +718,21 @@ fig_year.update_layout(
     )
 )
 
+fig_year.update_coloraxes(
+    colorbar=dict(
+        tickfont=dict(
+            color="#ffffff",
+            size=12
+        ),
+        title=dict(
+            font=dict(
+                color="#ffffff",
+                size=14
+            )
+        )
+    )
+)
+
 #graph 2 : earthquakes per month
 
 monthly_frequency = (
@@ -739,6 +754,7 @@ fig_month = px.bar(
          color_continuous_scale = "Teal"
 )
 
+
 fig_month.update_layout(
     **chart_layout,
     title_font=dict(
@@ -758,6 +774,21 @@ fig_month.update_layout(
     ),
     yaxis=dict(
         tickfont=dict(color="#ffffff")
+    )
+)
+
+fig_month.update_coloraxes(
+    colorbar=dict(
+        tickfont=dict(
+            color="#ffffff",
+            size=12
+        ),
+        title=dict(
+            font=dict(
+                color="#ffffff",
+                size=14
+            )
+        )
     )
 )
 
@@ -816,6 +847,21 @@ fig_region.update_layout(
     )
 )
 
+fig_region.update_coloraxes(
+    colorbar=dict(
+        tickfont=dict(
+            color="#ffffff",
+            size=12
+        ),
+        title=dict(
+            font=dict(
+                color="#ffffff",
+                size=14
+            )
+        )
+    )
+)
+
 #graph 4: earthquakes by magnitude
 magnitude_df = filtered_df.dropna(
     subset=["mag"]
@@ -851,6 +897,21 @@ fig_magnitude.update_layout(
     ),
     yaxis=dict(
         tickfont=dict(color="#ffffff")
+    )
+)
+
+fig_magnitude.update_coloraxes(
+    colorbar=dict(
+        tickfont=dict(
+            color="#ffffff",
+            size=12
+        ),
+        title=dict(
+            font=dict(
+                color="#ffffff",
+                size=14
+            )
+        )
     )
 )
 
