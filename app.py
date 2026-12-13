@@ -730,6 +730,20 @@ fig_month.update_layout(
     title_font=dict(
         color="#ffffff",
         size=12
+    ),
+    xaxis_title=dict(
+        text=t["graph_month"],
+        font=dict(color="#ffffff", size=14)
+    ),
+    yaxis_title=dict(
+        text=t["num_of_earthquakes"],
+        font=dict(color="#ffffff", size=14)
+    ),
+    xaxis=dict(
+        tickfont=dict(color="#ffffff")
+    ),
+    yaxis=dict(
+        tickfont=dict(color="#ffffff")
     )
 )
 
