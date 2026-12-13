@@ -333,7 +333,9 @@ def load_data():
         df["mag"], errors="coerce"
     )
 
-    df = df[~df["place"].str.contains("China", case=False, na=False)]
+    df = df[
+    df["place"].str.contains("Japan", case=False, na=False)
+    ].copy()
     
     df["region"] = (
          df["place"] 
