@@ -701,6 +701,20 @@ fig_year.update_layout(
     title_font=dict(
         color="#ffffff",
         size=12
+    ),
+    xaxis_title=dict(
+        text=t["graph_year"],
+        font=dict(color="#ffffff", size=14)
+    ),
+    yaxis_title=dict(
+        text=t["num_of_earthquakes"],
+        font=dict(color="#ffffff", size=14)
+    ),
+    xaxis=dict(
+        tickfont=dict(color="#ffffff")
+    ),
+    yaxis=dict(
+        tickfont=dict(color="#ffffff")
     )
 )
 
@@ -785,6 +799,20 @@ fig_region.update_layout(
     title_font=dict(
         color="#ffffff",
         size=12
+    ),
+    xaxis_title=dict(
+        text=t["region"],
+        font=dict(color="#ffffff", size=14)
+    ),
+    yaxis_title=dict(
+        text=t["num_of_earthquakes"],
+        font=dict(color="#ffffff", size=14)
+    ),
+    xaxis=dict(
+        tickfont=dict(color="#ffffff")
+    ),
+    yaxis=dict(
+        tickfont=dict(color="#ffffff")
     )
 )
 
@@ -809,6 +837,20 @@ fig_magnitude.update_layout(
     title_font=dict(
         color="#ffffff",
         size=12
+    ),
+    xaxis_title=dict(
+        text=t["graph_mag"],
+        font=dict(color="#ffffff", size=14)
+    ),
+    yaxis_title=dict(
+        text=t["graph_count"],
+        font=dict(color="#ffffff", size=14)
+    ),
+    xaxis=dict(
+        tickfont=dict(color="#ffffff")
+    ),
+    yaxis=dict(
+        tickfont=dict(color="#ffffff")
     )
 )
 
